@@ -1,0 +1,10 @@
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\bin\Debug\Sem_14_Grafito_2026.exe.config
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\bin\Debug\Sem_14_Grafito_2026.exe
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\bin\Debug\Sem_14_Grafito_2026.pdb
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\bin\Debug\Biblio.dll
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\bin\Debug\Biblio.pdb
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\obj\Debug\Sem_14_Grafito_2026.csproj.AssemblyReference.cache
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\obj\Debug\Sem_14_Grafito_2026.csproj.CoreCompileInputs.cache
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\obj\Debug\Sem_14_G.3A00DC25.Up2Date
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\obj\Debug\Sem_14_Grafito_2026.exe
+C:\Users\jhose\source\repos\Ejecucion\Sem_14_Grafito_2026\obj\Debug\Sem_14_Grafito_2026.pdb

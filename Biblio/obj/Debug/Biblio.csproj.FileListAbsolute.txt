@@ -1,0 +1,6 @@
+C:\Users\jhose\source\repos\Ejecucion\Biblio\bin\Debug\Biblio.dll
+C:\Users\jhose\source\repos\Ejecucion\Biblio\bin\Debug\Biblio.pdb
+C:\Users\jhose\source\repos\Ejecucion\Biblio\obj\Debug\Biblio.csproj.AssemblyReference.cache
+C:\Users\jhose\source\repos\Ejecucion\Biblio\obj\Debug\Biblio.csproj.CoreCompileInputs.cache
+C:\Users\jhose\source\repos\Ejecucion\Biblio\obj\Debug\Biblio.dll
+C:\Users\jhose\source\repos\Ejecucion\Biblio\obj\Debug\Biblio.pdb

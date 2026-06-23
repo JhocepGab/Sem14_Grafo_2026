@@ -11,12 +11,12 @@ namespace Sem_14_Grafito_2026
     {
         static void Main(string[] args)
         {
-            Grafo g = new Grafo(4);
-            g.GenerarMatriz();
-            g.mostrarMatriz();
+            Grafo gf = new Grafo(4);
+            gf.GenerarMatriz();
+            gf.mostrarMatriz();
             Console.ReadKey();
-            g.CrearGrafo();
-
+            gf.CrearGrafo();
+            gf.Recorrer(gf.GetInicio());
         }
     }
 }

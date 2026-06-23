@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="Biblio/Biblio.csproj" />
-  <Project Path="Sem_14_Grafito_2026/Sem_14_Grafito_2026.csproj" />
+  <Project Path="Biblio/Biblio.csproj" Id="ebe5771d-284a-4c7f-994d-5caa2246a09a" />
+  <Project Path="Sem_14_Grafito_2026/Sem_14_Grafito_2026.csproj" Id="7a9e6586-baeb-46c2-8dc7-c9f76141d7c1" />
 </Solution>

@@ -31,14 +31,17 @@ namespace Biblio
             }
             ma = new int[cant, cant];
         }
-
+        public VerticeNodo GetInicio()
+        {
+            return l_vertice.primero;
+        }
         //matrices
         public void GenerarMatriz()
         {
             Random r = new Random();
             for (int i = 0; i < ma.GetLength(0); i++)
             {
-                for (int j = 0; j < ma.GetLength(i); j++)
+                for (int j = 0; j < ma.GetLength(1); j++)
                 {
                     ma[i, j] = r.Next(0, 2);
                 }
